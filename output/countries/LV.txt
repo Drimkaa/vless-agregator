@@ -1,5 +1,5 @@
-#profile-title: VLESS LV 29.11 10:28
-#sub-info-text: Обновлено: 29.11.2026 10:28 МСК | Конфигов: 15 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS LV 29.11 19:56
+#sub-info-text: Обновлено: 29.11.2026 19:56 МСК | Конфигов: 15 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://13908eee-ea78-4363-adab-6cca98ecfce3@185.81.129.161:443?security=reality&encryption=none&pbk=q4_o7NvD6vQg4hYsyO29Q6PVufjTJHDUbQTqstre9EQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lite.3apes.pro#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23001
