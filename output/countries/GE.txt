@@ -1,0 +1,6 @@
+#profile-title: VLESS GE 04.12 12:40
+#sub-info-text: Обновлено: 04.12.2026 12:40 МСК | Конфигов: 2 | Страна по IP-адресу; доступность не проверялась
+#profile-update-interval: 2
+#subscriptions-sort-type: without
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@194.135.119.82:2053?type=ws&security=tls&fp=firefox&sni=vp4.1145678.xyz&host=vp4.1145678.xyz#%F0%9F%87%AC%F0%9F%87%AA%20GE%20%23001
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@194.135.119.82:2053?&security=tls&fp=chrome&sni=v4-77j.pages.dev&type=ws&headerType=none&host=v4-77j.pages.dev&path=%2F#%F0%9F%87%AC%F0%9F%87%AA%20GE%20%23002
