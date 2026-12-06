@@ -1,5 +1,5 @@
-#profile-title: VLESS KZ 06.12 00:54
-#sub-info-text: Обновлено: 06.12.2026 00:54 МСК | Конфигов: 14 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS KZ 06.12 06:15
+#sub-info-text: Обновлено: 06.12.2026 06:15 МСК | Конфигов: 14 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://9d05a16d-d605-4302-8579-0caee1501f3f@176.100.42.57:443?flow=xtls-rprx-vision&security=tls&sni=mosaic.keldari.online&alpn=h2,http/1.1&fp=chrome&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23001
