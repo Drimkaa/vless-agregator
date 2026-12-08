@@ -2,36 +2,36 @@
   "availability_checked": false,
   "country_counts": {
     "AZ": 1,
-    "BY": 7,
-    "DE": 609,
-    "EE": 61,
-    "FI": 171,
-    "KZ": 15,
-    "LT": 15,
-    "LV": 30,
-    "NL": 437,
-    "NO": 12,
-    "PL": 131,
-    "SE": 108,
-    "TR": 91
+    "BY": 6,
+    "DE": 611,
+    "EE": 45,
+    "FI": 148,
+    "KZ": 10,
+    "LT": 14,
+    "LV": 16,
+    "NL": 412,
+    "NO": 11,
+    "PL": 117,
+    "SE": 110,
+    "TR": 87
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-08T05:01:58+00:00",
-  "geoip_cached_ips": 2704,
-  "geoip_queried_ips": 258,
-  "parsed_nodes": 9644,
-  "resolved_hosts": 3185,
+  "generated_at": "2026-12-08T18:29:10+00:00",
+  "geoip_cached_ips": 2212,
+  "geoip_queried_ips": 141,
+  "parsed_nodes": 7020,
+  "resolved_hosts": 2496,
   "security_filter": "disabled",
-  "selected_nodes": 1688,
+  "selected_nodes": 1588,
   "sources": {
     "alirewa": {
-      "parsed": 856,
+      "parsed": 854,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "parsed": 5351,
+      "parsed": 5254,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -47,15 +47,15 @@
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 2708,
+      "parsed": 214,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 147,
+      "parsed": 114,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
-      "parsed": 495,
+      "parsed": 497,
       "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt"
     },
     "p-configs": {
@@ -83,6 +83,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 6974,
-  "unresolved_hosts": 243
+  "unique_nodes": 4551,
+  "unresolved_hosts": 245
 }
