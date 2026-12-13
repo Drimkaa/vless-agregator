@@ -1,5 +1,5 @@
-#profile-title: VLESS LT 13.12 09:26
-#sub-info-text: Обновлено: 13.12.2026 09:26 МСК | Конфигов: 11 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS LT 14.12 02:48
+#sub-info-text: Обновлено: 14.12.2026 02:48 МСК | Конфигов: 11 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://75fd076a-5374-466d-a41e-2c24ca577351@179.253.154.154:443?security=reality&encryption=none&pbk=0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=reeltiles.com&sid=041a595c72d82db0#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23001
