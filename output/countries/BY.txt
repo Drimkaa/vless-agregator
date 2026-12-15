@@ -1,5 +1,5 @@
-#profile-title: VLESS BY 14.12 17:08
-#sub-info-text: Обновлено: 14.12.2026 17:08 МСК | Конфигов: 1 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS BY 15.12 14:27
+#sub-info-text: Обновлено: 15.12.2026 14:27 МСК | Конфигов: 1 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://2b884bbc-5674-4360-a782-62189b5ec314@138.249.14.235:443?security=reality&encryption=none&pbk=VJW18faTJ9MNU_LWHziWlo-BTrevTZ9xxtaif553CRo&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=by.global-cdn.org&sid=7a3f9e2b1c8d4f6a#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23001
