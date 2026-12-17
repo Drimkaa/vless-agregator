@@ -1,6 +1,7 @@
-#profile-title: VLESS BY 16.12 20:15
-#sub-info-text: Обновлено: 16.12.2026 20:15 МСК | Конфигов: 2 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS BY 17.12 03:06
+#sub-info-text: Обновлено: 17.12.2026 03:06 МСК | Конфигов: 3 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://2b884bbc-5674-4360-a782-62189b5ec314@138.249.14.235:443?security=reality&encryption=none&pbk=VJW18faTJ9MNU_LWHziWlo-BTrevTZ9xxtaif553CRo&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=by.global-cdn.org&sid=7a3f9e2b1c8d4f6a#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23001
-vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=none&encryption=none&type=xhttp#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23002
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?security=none&type=xhttp&path=%2F&packetEncoding=xudp&mode=auto&encryption=none#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23002
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=none&encryption=none&type=xhttp#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23003
