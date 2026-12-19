@@ -1,5 +1,5 @@
-#profile-title: VLESS FI 19.12 02:43
-#sub-info-text: Обновлено: 19.12.2026 02:43 МСК | Конфигов: 144 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS FI 19.12 08:14
+#sub-info-text: Обновлено: 19.12.2026 08:14 МСК | Конфигов: 145 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://2bb8b13c-b3f0-2552-da05-d0929bfb36db@104.245.240.4:443?mode=auto&path=/&security=reality&encryption=none&pbk=skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU&fp=chrome&type=xhttp&sni=download.nvidia.com#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23001
@@ -97,8 +97,8 @@ vless://05bfcbaa-cba0-4bce-9103-09fe3f5f0667@65.109.238.140:443?path=%2Fapi%2Fv3
 vless://8df2e661-6f46-471b-9133-7fc13a0daa35@65.109.28.164:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=web.eitaa.com&fp=chrome&pbk=jDoORbrtDrvAlFSo19CJbc99C4ev8SAo1MwczSUt9no&sid=90ec9bba2019&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23093
 vless://8df2e661-6f46-471b-9133-7fc13a0daa35@65.109.28.164:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=web.eitaa.com&fp=firefox&pbk=jDoORbrtDrvAlFSo19CJbc99C4ev8SAo1MwczSUt9no&sid=90ec9bba2019&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23094
 vless://2d96d4d6-a276-4ab5-9f20-8dc5cbf6e902@72.35.246.31:1244?security=reality&encryption=none&pbk=gHG_cbbi-OJKY2tBQTqz1QryfmmRZEQ7BQgymimukkQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=axisvpn.ru&sid=6ba85179e30d4fc2#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23095
-vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.cloudflare.com&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23096
-vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23097
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23096
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.cloudflare.com&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23097
 vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23098
 vless://8535e46f-4c0b-4b02-9369-d4d553c9a892@78.17.116.201:443?security=reality&encryption=none&pbk=ho99K9SlOhJxolr4nVfw8SV4Z1yI22KaKaxUfk2o8jE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.nokia.com#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23099
 vless://06d44c57-8e1a-41f4-b9c4-65d35869e078@78.17.4.20:13868?encryption=none&type=tcp&security=reality&pbk=8SX8GXMe3lXOyY_acO4HFXXYJn_rOOf4zkYFrifV1Tk&sid=e852dc&sni=www.epicgames.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23100
@@ -146,3 +146,4 @@ vless://a0299431-182f-40e1-b25e-73be4ecdb233@swe4.mlbaz.ir:8880?security=none&en
 vless://889d642e-5d0f-44e6-956a-fee3ae5d671c@tun-4.katooniha.my.id:3300?security=reality&encryption=none&pbk=tfO2La00NpMOsJRHaEBnsK14n1q-b3IntO0PDr34B2A&headerType=&fp=chrome&type=tcp&sni=lamssettings-pa.googleapis.com&sid=b3af270d10262f3e#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23142
 vless://a9326747-fcd9-466d-b451-9495457edfae@ultrafi2.scalenot.com:443?security=reality&encryption=none&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ultrafi2.scalenot.com&sid=48900d5e744ad448#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23143
 vless://91a32c70-7a90-42ca-94d5-cd44b98cd262@www.e.mobilenarges.ir:7333?security=reality&alpn=http/1.1&encryption=none&pbk=isO0qF2Xg6UI1GKARgfg9UHZSrrUBcOazkz04mTl-kE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=amp-api-edge.apps.apple.com&sid=0f62cf6250eb31c0#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23144
+vless://f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a@www.tgju.org:443?mode=stream-up&path=/&security=tls&alpn=h3,h2&encryption=none&insecure=0&host=APP-FI-2.85858569.XYZ&fp=chrome&type=xhttp&allowInsecure=0&sni=1Z6i1nhm.85858569.Xyz#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%23145
