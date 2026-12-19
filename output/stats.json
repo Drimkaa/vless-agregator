@@ -3,36 +3,36 @@
   "country_counts": {
     "AZ": 1,
     "BY": 2,
-    "DE": 662,
-    "EE": 35,
-    "FI": 146,
+    "DE": 663,
+    "EE": 32,
+    "FI": 154,
     "GE": 4,
-    "KZ": 6,
+    "KZ": 5,
     "LT": 13,
-    "LV": 12,
-    "NL": 447,
+    "LV": 13,
+    "NL": 455,
     "NO": 9,
-    "PL": 91,
-    "SE": 113,
+    "PL": 87,
+    "SE": 112,
     "TR": 75
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-19T12:10:37+00:00",
-  "geoip_cached_ips": 2423,
-  "geoip_queried_ips": 50,
-  "parsed_nodes": 7123,
-  "resolved_hosts": 2687,
+  "generated_at": "2026-12-19T17:06:39+00:00",
+  "geoip_cached_ips": 2342,
+  "geoip_queried_ips": 105,
+  "parsed_nodes": 6829,
+  "resolved_hosts": 2650,
   "security_filter": "disabled",
-  "selected_nodes": 1616,
+  "selected_nodes": 1625,
   "sources": {
     "alirewa": {
-      "parsed": 843,
+      "parsed": 836,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "parsed": 4950,
+      "parsed": 4952,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -48,11 +48,11 @@
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 706,
+      "parsed": 413,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 35,
+      "parsed": 30,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
@@ -64,7 +64,7 @@
       "url": "https://raw.githubusercontent.com/VovaplusEXP/p-configs/main/Splitted-By-Protocol-Secure/vless.txt"
     },
     "proxycollector": {
-      "parsed": 7,
+      "parsed": 16,
       "url": "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt"
     }
   },
@@ -84,6 +84,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4980,
-  "unresolved_hosts": 247
+  "unique_nodes": 4686,
+  "unresolved_hosts": 244
 }
