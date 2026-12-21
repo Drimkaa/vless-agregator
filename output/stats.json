@@ -3,28 +3,28 @@
   "country_counts": {
     "AZ": 1,
     "DE": 611,
-    "EE": 31,
-    "FI": 142,
+    "EE": 30,
+    "FI": 135,
     "GE": 4,
     "KZ": 5,
-    "LT": 9,
+    "LT": 11,
     "LV": 11,
-    "NL": 423,
+    "NL": 428,
     "NO": 9,
-    "PL": 76,
-    "SE": 106,
+    "PL": 66,
+    "SE": 107,
     "TR": 87
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-20T23:35:13+00:00",
-  "geoip_cached_ips": 2335,
-  "geoip_queried_ips": 71,
-  "parsed_nodes": 6819,
-  "resolved_hosts": 2621,
+  "generated_at": "2026-12-21T05:42:09+00:00",
+  "geoip_cached_ips": 1575,
+  "geoip_queried_ips": 830,
+  "parsed_nodes": 6996,
+  "resolved_hosts": 2662,
   "security_filter": "disabled",
-  "selected_nodes": 1515,
+  "selected_nodes": 1505,
   "sources": {
     "alirewa": {
       "parsed": 851,
@@ -47,15 +47,15 @@
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 409,
+      "parsed": 586,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 9,
+      "parsed": 7,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
-      "parsed": 496,
+      "parsed": 498,
       "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt"
     },
     "p-configs": {
@@ -83,6 +83,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4668,
+  "unique_nodes": 4825,
   "unresolved_hosts": 256
 }
