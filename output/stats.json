@@ -2,36 +2,36 @@
   "availability_checked": false,
   "country_counts": {
     "AZ": 1,
-    "DE": 615,
-    "EE": 27,
-    "FI": 134,
+    "DE": 608,
+    "EE": 28,
+    "FI": 127,
     "GE": 4,
-    "KZ": 6,
+    "KZ": 5,
     "LT": 11,
     "LV": 11,
-    "NL": 440,
+    "NL": 429,
     "NO": 9,
-    "PL": 68,
-    "SE": 108,
-    "TR": 87
+    "PL": 67,
+    "SE": 110,
+    "TR": 86
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-21T15:24:57+00:00",
-  "geoip_cached_ips": 2366,
-  "geoip_queried_ips": 77,
-  "parsed_nodes": 6995,
-  "resolved_hosts": 2697,
+  "generated_at": "2026-12-21T23:01:23+00:00",
+  "geoip_cached_ips": 2306,
+  "geoip_queried_ips": 89,
+  "parsed_nodes": 6873,
+  "resolved_hosts": 2644,
   "security_filter": "disabled",
-  "selected_nodes": 1521,
+  "selected_nodes": 1496,
   "sources": {
     "alirewa": {
-      "parsed": 846,
+      "parsed": 806,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "parsed": 4967,
+      "parsed": 4894,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -55,7 +55,7 @@
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
-      "parsed": 498,
+      "parsed": 495,
       "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt"
     },
     "p-configs": {
@@ -63,7 +63,7 @@
       "url": "https://raw.githubusercontent.com/VovaplusEXP/p-configs/main/Splitted-By-Protocol-Secure/vless.txt"
     },
     "proxycollector": {
-      "parsed": 7,
+      "parsed": 1,
       "url": "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt"
     }
   },
@@ -83,6 +83,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4890,
-  "unresolved_hosts": 261
+  "unique_nodes": 4783,
+  "unresolved_hosts": 245
 }

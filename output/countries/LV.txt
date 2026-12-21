@@ -1,5 +1,5 @@
-#profile-title: VLESS LV 21.12 18:24
-#sub-info-text: Обновлено: 21.12.2026 18:24 МСК | Конфигов: 11 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS LV 22.12 02:01
+#sub-info-text: Обновлено: 22.12.2026 02:01 МСК | Конфигов: 11 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?security=reality&encryption=none&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&headerType=none&fp=chrome&spx=/b3f2fa7448676a1&type=tcp&sni=nvplm.stg.nvidia.com&sid=3b#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23001
