@@ -2,36 +2,37 @@
   "availability_checked": false,
   "country_counts": {
     "AZ": 1,
-    "DE": 608,
-    "EE": 28,
-    "FI": 127,
-    "GE": 4,
-    "KZ": 5,
+    "BY": 1,
+    "DE": 605,
+    "EE": 26,
+    "FI": 139,
+    "GE": 2,
+    "KZ": 7,
     "LT": 11,
-    "LV": 11,
-    "NL": 429,
-    "NO": 9,
-    "PL": 67,
-    "SE": 110,
+    "LV": 12,
+    "NL": 410,
+    "NO": 8,
+    "PL": 61,
+    "SE": 99,
     "TR": 86
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-21T23:01:23+00:00",
-  "geoip_cached_ips": 2306,
-  "geoip_queried_ips": 89,
-  "parsed_nodes": 6873,
-  "resolved_hosts": 2644,
+  "generated_at": "2026-12-22T06:44:33+00:00",
+  "geoip_cached_ips": 2229,
+  "geoip_queried_ips": 122,
+  "parsed_nodes": 6764,
+  "resolved_hosts": 2597,
   "security_filter": "disabled",
-  "selected_nodes": 1496,
+  "selected_nodes": 1468,
   "sources": {
     "alirewa": {
-      "parsed": 806,
+      "parsed": 804,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "parsed": 4894,
+      "parsed": 4783,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -55,7 +56,7 @@
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
-      "parsed": 495,
+      "parsed": 499,
       "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt"
     },
     "p-configs": {
@@ -83,6 +84,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4783,
-  "unresolved_hosts": 245
+  "unique_nodes": 4707,
+  "unresolved_hosts": 238
 }
