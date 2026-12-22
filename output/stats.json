@@ -2,36 +2,36 @@
   "availability_checked": false,
   "country_counts": {
     "AZ": 1,
-    "DE": 618,
-    "EE": 26,
-    "FI": 145,
+    "DE": 623,
+    "EE": 28,
+    "FI": 150,
     "GE": 2,
     "KZ": 7,
     "LT": 11,
-    "LV": 12,
-    "NL": 345,
+    "LV": 13,
+    "NL": 443,
     "NO": 8,
-    "PL": 63,
-    "SE": 112,
-    "TR": 82
+    "PL": 62,
+    "SE": 108,
+    "TR": 81
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-22T15:53:13+00:00",
-  "geoip_cached_ips": 2269,
-  "geoip_queried_ips": 108,
-  "parsed_nodes": 6733,
-  "resolved_hosts": 2614,
+  "generated_at": "2026-12-22T21:28:30+00:00",
+  "geoip_cached_ips": 2267,
+  "geoip_queried_ips": 66,
+  "parsed_nodes": 6394,
+  "resolved_hosts": 2501,
   "security_filter": "disabled",
-  "selected_nodes": 1432,
+  "selected_nodes": 1537,
   "sources": {
     "alirewa": {
-      "parsed": 856,
+      "parsed": 857,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "parsed": 4703,
+      "parsed": 4706,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -47,15 +47,15 @@
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 586,
+      "parsed": 187,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 7,
+      "parsed": 60,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
-      "parsed": 496,
+      "parsed": 497,
       "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt"
     },
     "p-configs": {
@@ -63,7 +63,7 @@
       "url": "https://raw.githubusercontent.com/VovaplusEXP/p-configs/main/Splitted-By-Protocol-Secure/vless.txt"
     },
     "proxycollector": {
-      "parsed": 1,
+      "parsed": 3,
       "url": "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt"
     }
   },
@@ -83,6 +83,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4756,
-  "unresolved_hosts": 243
+  "unique_nodes": 4370,
+  "unresolved_hosts": 245
 }
