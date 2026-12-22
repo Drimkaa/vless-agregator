@@ -1,10 +1,10 @@
-#profile-title: VLESS KZ 22.12 09:44
-#sub-info-text: Обновлено: 22.12.2026 09:44 МСК | Конфигов: 7 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS KZ 22.12 18:53
+#sub-info-text: Обновлено: 22.12.2026 18:53 МСК | Конфигов: 7 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://probabblynot-ch@194.76.18.126:2087?alpn=http/1.1&encryption=none&fp=chrome&host=probabblynot.fazelextremeisreal.com&path=/@probabblynot&security=tls&sni=probabblynot.fazelextremeisreal.com&type=ws#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23001
 vless://b481bdf0-bf4b-464a-8357-725a0bb5a7d9@194.76.18.143:443?path=%2Fb481bdf0-bf4b-464a-8357-725a0bb5a7d9&security=tls&encryption=none&host=hdfyreplace3.parthianempire.org&type=ws&sni=hdfyreplace3.parthianempire.org#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23002
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&fp=chrome&host=3h-kazakhstan1.09vpn.com&path=/vless/&security=tls&sni=3h-kazakhstan1.09vpn.com&type=ws#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23003
+vless://59dc4549-b454-45f5-bf75-53c06db0459f@194.76.18.253:2082?path=%2Fd3d3LmlyYW5ob3N0LmNvbQ%3D%3D%3Fed%3D2082Telegram+%3A&security=none&encryption=none&host=djdjsns.varzesh3.com.tr&type=httpupgrade#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23003
 vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?path=%2Fvless%2F&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23004
 vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23005
 vless://d433cd75-f7fd-4e95-b4c2-082c2649c324@46.8.79.62:443?security=reality&encryption=none&pbk=NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tent.clubster.org.uk&sid=9141a2d41d3b968f#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23006
