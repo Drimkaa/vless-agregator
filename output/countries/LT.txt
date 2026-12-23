@@ -1,5 +1,5 @@
-#profile-title: VLESS LT 23.12 00:28
-#sub-info-text: Обновлено: 23.12.2026 00:28 МСК | Конфигов: 11 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS LT 23.12 05:21
+#sub-info-text: Обновлено: 23.12.2026 05:21 МСК | Конфигов: 11 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://455cfdc6-9abf-4e40-863f-5ff6cc63457c@107.181.151.241:443?security=reality&encryption=none&pbk=FjcEZNQ8t5E4R04_11T6ghsOutdqwKKrelkuadakoQg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=18e4d2d21241#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23001
