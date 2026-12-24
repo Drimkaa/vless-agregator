@@ -3,36 +3,36 @@
   "country_counts": {
     "AZ": 1,
     "BY": 2,
-    "DE": 582,
-    "EE": 45,
+    "DE": 584,
+    "EE": 42,
     "FI": 132,
     "GE": 1,
     "KZ": 7,
-    "LT": 12,
+    "LT": 13,
     "LV": 13,
-    "NL": 469,
+    "NL": 365,
     "NO": 8,
-    "PL": 75,
+    "PL": 76,
     "SE": 106,
     "TR": 75
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-24T00:22:35+00:00",
-  "geoip_cached_ips": 2189,
-  "geoip_queried_ips": 71,
-  "parsed_nodes": 6402,
-  "resolved_hosts": 2416,
+  "generated_at": "2026-12-24T08:52:36+00:00",
+  "geoip_cached_ips": 2209,
+  "geoip_queried_ips": 50,
+  "parsed_nodes": 6374,
+  "resolved_hosts": 2422,
   "security_filter": "disabled",
-  "selected_nodes": 1528,
+  "selected_nodes": 1425,
   "sources": {
     "alirewa": {
-      "parsed": 891,
+      "parsed": 880,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "parsed": 4439,
+      "parsed": 4445,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -48,11 +48,11 @@
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 361,
+      "parsed": 346,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 129,
+      "parsed": 121,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
@@ -84,6 +84,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4305,
-  "unresolved_hosts": 234
+  "unique_nodes": 4279,
+  "unresolved_hosts": 231
 }

@@ -1,5 +1,5 @@
-#profile-title: VLESS TR 24.12 03:22
-#sub-info-text: Обновлено: 24.12.2026 03:22 МСК | Конфигов: 75 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS TR 24.12 11:52
+#sub-info-text: Обновлено: 24.12.2026 11:52 МСК | Конфигов: 75 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://e8ded7a6-7d8f-47ab-87b6-5f153dd84b38@107.161.174.84:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.GXm2hmwl_DzB8P_rQu7KCwfKIs-i_Oslg5X__qwahGA&host=tgju.org&headerType=http&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20%23001
