@@ -1,5 +1,0 @@
-#profile-title: VLESS GE 24.12 11:52
-#sub-info-text: Обновлено: 24.12.2026 11:52 МСК | Конфигов: 1 | Страна по IP-адресу; доступность не проверялась
-#profile-update-interval: 2
-#subscriptions-sort-type: without
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@ge.eclipsecore.is:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw&security=reality&sid=f9fa6cd4cd545ba9&sni=cdn.external.exit78.eclipsecore.is&type=tcp#%F0%9F%87%AC%F0%9F%87%AA%20GE%20%23001
