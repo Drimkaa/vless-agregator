@@ -1,8 +1,8 @@
-#profile-title: VLESS LV 25.12 01:56
-#sub-info-text: Обновлено: 25.12.2026 01:56 МСК | Конфигов: 14 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS LV 25.12 09:01
+#sub-info-text: Обновлено: 25.12.2026 09:01 МСК | Конфигов: 15 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
-vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@187.52.41.236:19453?encryption=none&type=xhttp&security=reality&path=%2Fvectra-xhttp-test&mode=auto&sni=187.52.41.236&fp=chrome&pbk=PrSnUOm8z4-atpONH3s55K4dXfwCIIeQWfnXBYmcPgw&sid=01aab7b64049fae9#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23001
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@138.124.63.9:443?flow=xtls-rprx-vision&security=reality&sni=s1.lv2.chillguy.pro&fp=chrome&pbk=MUpTtPYX_6nxp0Rb9rNDL0g7EeGhXMAxxK3iiorW2RU&sid=82778ca6&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23001
 vless://f62df9d7-8491-4214-9ef1-40af4a5914ec@31.57.157.54:8080?security=reality&encryption=mlkem768x25519plus.native.0rtt.xM-ikiKRHFgwNHu9H8UgNGYLW15_tknnoSPm0eNhCU8&pbk=AwVCzwCo-vP_z9Rowdp61yxAN7EViIGFpaL_dK9dhSU&host=%2F%3FTelegram---V2XAY&headerType=none&fp=chrome&spx=%2F08f01e66d38f9d9&type=tcp&sni=timeline.www.cloudflare.com&sid=39986650#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23002
 vless://c934b37d-f794-4b7d-a590-13f736ea5cab@31.57.24.177:443?mode=packet-up&path=/SmlDER32Ja&security=tls&alpn=h2,http/1.1&encryption=none&extra={#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23003
 vless://c934b37d-f794-4b7d-a590-13f736ea5cab@31.57.24.177:443?mode=packet-up&path=%2FSmlDER32Ja&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=slv04.subsconnect.com&fp=safari&type=xhttp&allowInsecure=0&sni=slv04.subsconnect.com#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23004
@@ -15,4 +15,5 @@ vless://eb64e036-d64e-42d7-94ac-9800d8f16b08@46.8.228.52:28329?mode=auto&path=%2
 vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=status74.killershop.shop&sid=1b2a3f#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23011
 vless://70e20b2e-3b1f-4c25-9a3d-9240570391bb@89.36.161.222:2083?encryption=none&security=tls&serviceName=grpc&sni=laoye.in-gect.fun&type=grpc#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23012
 vless://70e20b2e-3b1f-4c25-9a3d-9240570391bb@89.36.161.222:2096?encryption=none&host=laoye.in-gect.fun&path=%2F&security=none&type=ws#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23013
-vless://5da05cf7-9913-45a9-a7c6-71a41b1cd713@l4.l-itx.info:7443?mode=gun&security=reality&encryption=none&authority=colorlib.com&pbk=F2MKDw5CCtP1oXIej2EgNxB01k3eyNu7tKCFfucgnRA&fp=chrome&type=grpc&serviceName=xyz&sni=colorlib.com&sid=6ba85179e30d4fc3#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23014
+vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@94.158.219.94:443?encryption=none&security=tls&sni=byyzz.pages.dev&fp=chrome&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23014
+vless://5da05cf7-9913-45a9-a7c6-71a41b1cd713@l4.l-itx.info:7443?mode=gun&security=reality&encryption=none&authority=colorlib.com&pbk=F2MKDw5CCtP1oXIej2EgNxB01k3eyNu7tKCFfucgnRA&fp=chrome&type=grpc&serviceName=xyz&sni=colorlib.com&sid=6ba85179e30d4fc3#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23015
