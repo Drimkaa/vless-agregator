@@ -1,5 +1,5 @@
-#profile-title: VLESS KZ 25.12 16:48
-#sub-info-text: Обновлено: 25.12.2026 16:48 МСК | Конфигов: 8 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS KZ 25.12 22:50
+#sub-info-text: Обновлено: 25.12.2026 22:50 МСК | Конфигов: 8 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=chrome&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23001
