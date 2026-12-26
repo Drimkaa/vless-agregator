@@ -1,26 +1,37 @@
 {
   "availability_checked": false,
   "country_counts": {
-    "EE": 1,
-    "NL": 17
+    "AZ": 1,
+    "BY": 1,
+    "DE": 587,
+    "EE": 31,
+    "FI": 145,
+    "KZ": 9,
+    "LT": 17,
+    "LV": 20,
+    "NL": 364,
+    "NO": 7,
+    "PL": 75,
+    "SE": 117,
+    "TR": 63
   },
   "country_mode": "server_address_ipinfo",
-  "failed_sources": 7,
-  "fetched_sources": 3,
-  "generated_at": "2026-12-26T13:05:37+00:00",
-  "geoip_cached_ips": 135,
-  "geoip_queried_ips": 5,
-  "parsed_nodes": 555,
-  "resolved_hosts": 147,
+  "failed_sources": 3,
+  "fetched_sources": 7,
+  "generated_at": "2026-12-26T18:52:28+00:00",
+  "geoip_cached_ips": 2317,
+  "geoip_queried_ips": 97,
+  "parsed_nodes": 6422,
+  "resolved_hosts": 2552,
   "security_filter": "disabled",
-  "selected_nodes": 18,
+  "selected_nodes": 1437,
   "sources": {
     "alirewa": {
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "parsed": 844,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "parsed": 4550,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -28,31 +39,31 @@
       "url": "https://raw.githubusercontent.com/CaptchaQ/vless-servers/main/working_all.txt"
     },
     "ebrasha": {
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": "HTTPError: HTTP Error 404: Not Found",
       "url": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/vless_configs.txt"
     },
     "epodonios": {
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": "HTTPError: HTTP Error 404: Not Found",
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 349,
+      "parsed": 317,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 122,
+      "parsed": 125,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "parsed": 499,
       "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt"
     },
     "p-configs": {
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "error": "HTTPError: HTTP Error 404: Not Found",
       "url": "https://raw.githubusercontent.com/VovaplusEXP/p-configs/main/Splitted-By-Protocol-Secure/vless.txt"
     },
     "proxycollector": {
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+      "parsed": 3,
       "url": "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt"
     }
   },
@@ -72,6 +83,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 412,
-  "unresolved_hosts": 0
+  "unique_nodes": 4292,
+  "unresolved_hosts": 227
 }
