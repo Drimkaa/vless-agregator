@@ -1,6 +1,17 @@
-#profile-title: VLESS KZ 26.12 02:59
-#sub-info-text: Обновлено: 26.12.2026 02:59 МСК | Конфигов: 2 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS KZ 26.12 08:54
+#sub-info-text: Обновлено: 26.12.2026 08:54 МСК | Конфигов: 13 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
-vless://b481bdf0-bf4b-464a-8357-725a0bb5a7d9@194.76.18.143:443?path=%2Fb481bdf0-bf4b-464a-8357-725a0bb5a7d9&security=tls&encryption=none&host=hdfyreplace3.parthianempire.org&type=ws&sni=hdfyreplace3.parthianempire.org#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23001
-vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kz.pink-service.ru&fp=firefox&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23002
+vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=chrome&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23001
+vless://probabblynot-ch@194.76.18.126:2087?alpn=http/1.1&encryption=none&fp=chrome&host=probabblynot.fazelextremeisreal.com&path=/@probabblynot&security=tls&sni=probabblynot.fazelextremeisreal.com&type=ws#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23002
+vless://b481bdf0-bf4b-464a-8357-725a0bb5a7d9@194.76.18.143:443?path=%2Fb481bdf0-bf4b-464a-8357-725a0bb5a7d9&security=tls&encryption=none&host=hdfyreplace3.parthianempire.org&type=ws&sni=hdfyreplace3.parthianempire.org#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23003
+vless://5b20b66b-5e7e-4c00-a3b0-ce5de8611c4d@31.43.179.0:443?encryption=none&fp=firefox&host=worker3.simax49258.workers.dev&path=/6q9UJmS2CckAEFb1&security=tls&sni=worker3.simax49258.workers.dev&type=ws#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23004
+vless://f863bc2a-daf7-4c9c-8070-b780ddbaddcb@31.43.179.0:443?host=worker2.peramip455.workers.dev&path=/6q9UJmS2CckAEFb1&security=tls&sni=worker2.peramip455.workers.dev&type=ws#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23005
+vless://f863bc2a-daf7-4c9c-8070-b780ddbaddcb@31.43.179.0:443?fp=firefox&host=worker2.peramip455.workers.dev&path=%2F6q9UJmS2CckAEFb1&security=tls&sni=worker2.peramip455.workers.dev&type=ws#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23006
+vless://f863bc2a-daf7-4c9c-8070-b780ddbaddcb@31.43.179.0:443?security=tls&type=ws&path=%2F6q9UJmS2CckAEFb1&host=worker2.peramip455.workers.dev&packetEncoding=xudp&sni=worker2.peramip455.workers.dev&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23007
+vless://f863bc2a-daf7-4c9c-8070-b780ddbaddcb@31.43.179.0:443?type=ws&path=%252F6q9UJmS2CckAEFb1&host=worker2.peramip455.workers.dev&security=tls&sni=worker2.peramip455.workers.dev&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23008
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23009
+vless://d433cd75-f7fd-4e95-b4c2-082c2649c324@46.8.79.62:443?security=reality&encryption=none&pbk=NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tent.clubster.org.uk&sid=9141a2d41d3b968f#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23010
+vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&encryption=none&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.koteika3528.dev&sid=36f3c7#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23011
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23012
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%23013
