@@ -3,35 +3,35 @@
   "country_counts": {
     "AZ": 1,
     "BY": 1,
-    "DE": 555,
-    "EE": 31,
-    "FI": 140,
-    "KZ": 11,
+    "DE": 577,
+    "EE": 37,
+    "FI": 152,
+    "KZ": 17,
     "LT": 17,
-    "LV": 18,
-    "NL": 364,
+    "LV": 29,
+    "NL": 386,
     "NO": 6,
     "PL": 77,
-    "SE": 128,
+    "SE": 127,
     "TR": 65
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-26T23:40:46+00:00",
-  "geoip_cached_ips": 2291,
-  "geoip_queried_ips": 153,
-  "parsed_nodes": 6474,
-  "resolved_hosts": 2614,
+  "generated_at": "2026-12-27T05:47:08+00:00",
+  "geoip_cached_ips": 2949,
+  "geoip_queried_ips": 182,
+  "parsed_nodes": 9458,
+  "resolved_hosts": 3364,
   "security_filter": "disabled",
-  "selected_nodes": 1414,
+  "selected_nodes": 1492,
   "sources": {
     "alirewa": {
-      "parsed": 933,
+      "parsed": 929,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "parsed": 4474,
+      "parsed": 4484,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -47,15 +47,15 @@
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 369,
+      "parsed": 3316,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 113,
+      "parsed": 143,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
-      "parsed": 498,
+      "parsed": 499,
       "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt"
     },
     "p-configs": {
@@ -83,6 +83,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4452,
-  "unresolved_hosts": 242
+  "unique_nodes": 7442,
+  "unresolved_hosts": 247
 }
