@@ -1,5 +1,7 @@
-#profile-title: VLESS BY 29.12 15:34
-#sub-info-text: Обновлено: 29.12.2026 15:34 МСК | Конфигов: 1 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS BY 30.12 00:13
+#sub-info-text: Обновлено: 30.12.2026 00:13 МСК | Конфигов: 3 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
-vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=&encryption=none&type=xhttp#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23001
+vless://8d562809-fcba-4612-a8bb-e5e008c36112@134.17.14.102:443?alpn=h2&encryption=none&extra={#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23001
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=&encryption=none&type=xhttp#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23002
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=none&encryption=none&type=xhttp#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23003
