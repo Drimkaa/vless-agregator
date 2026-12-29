@@ -1,5 +1,5 @@
-#profile-title: VLESS EE 28.12 22:02
-#sub-info-text: Обновлено: 28.12.2026 22:02 МСК | Конфигов: 30 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS EE 29.12 05:57
+#sub-info-text: Обновлено: 29.12.2026 05:57 МСК | Конфигов: 28 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://2edfd299-fd54-4056-9d79-3c99f19bdae1@132.243.223.227:2101?encryption=none&security=tls&sni=132-243-223-227.sslip.io&fp=chrome&insecure=0&allowInsecure=0&type=grpc&authority=&serviceName=fi-grpc-test&mode=gun#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23001
@@ -27,8 +27,6 @@ vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@ad3b88t.se5.h1clayd.shop:443?securi
 vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@ad3b88t.se5.h1clayd.shop:443?security=reality&encryption=none&pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ad3b88t.se5.h1clayd.shop&sid=72970fffa25bc747#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23023
 vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@ad3b88t.se5.h1clayd.shop:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&security=reality&sid=72970fffa25bc747&sni=ad3b88t.se5.h1clayd.shop&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23024
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=cdn-usa.peregrine-sub.net&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&sid=9b4f3c3936a17085#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23025
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?security=reality&encryption=none&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cdn-usa.peregrine-sub.net&sid=9b4f3c3936a17085#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23026
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@news.cityguide.site:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=news.cityguide.site#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23027
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23028
-vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@snapshots.videolanecloud.com:443?type=grpc&security=reality&fp=firefox&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&sni=snapshots.videolanecloud.com&serviceName=grpc-yandex#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23029
-vless://49256b8d-83c0-5553-8b15-62b2a7a3c6f0@x.zahar.top:443?path=/websocket?ed=2560&security=tls&encryption=none&insecure=1&host=x.zahar.top&fp=chrome&type=ws&allowInsecure=1&sni=x.zahar.top#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23030
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@news.cityguide.site:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=news.cityguide.site#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23026
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23027
+vless://49256b8d-83c0-5553-8b15-62b2a7a3c6f0@x.zahar.top:443?path=/websocket?ed=2560&security=tls&encryption=none&insecure=1&host=x.zahar.top&fp=chrome&type=ws&allowInsecure=1&sni=x.zahar.top#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23028

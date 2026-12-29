@@ -1,5 +1,5 @@
-#profile-title: VLESS BY 28.12 22:02
-#sub-info-text: Обновлено: 28.12.2026 22:02 МСК | Конфигов: 2 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS BY 29.12 05:57
+#sub-info-text: Обновлено: 29.12.2026 05:57 МСК | Конфигов: 2 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://8d562809-fcba-4612-a8bb-e5e008c36112@134.17.14.124:443?encryption=none&type=xhttp&security=tls&sni=byw-2.avito.business&fp=chrome&alpn=h2&path=/api/v2/upload/8a3f1c5be24d2854&mode=stream-one&extra={#%F0%9F%87%A7%F0%9F%87%BE%20BY%20%23001
