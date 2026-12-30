@@ -1,5 +1,5 @@
-#profile-title: VLESS LT 30.12 00:13
-#sub-info-text: Обновлено: 30.12.2026 00:13 МСК | Конфигов: 12 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS LT 30.12 05:42
+#sub-info-text: Обновлено: 30.12.2026 05:42 МСК | Конфигов: 12 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://455cfdc6-9abf-4e40-863f-5ff6cc63457c@107.181.151.241:443?security=reality&encryption=none&pbk=FjcEZNQ8t5E4R04_11T6ghsOutdqwKKrelkuadakoQg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=18e4d2d21241#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23001
@@ -10,7 +10,7 @@ vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@87.239.249.137:443?security=reality
 vless://50414e45-4c5f-5a45-5553-2be88f1accda@89.116.161.34:2083?path=/stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&encryption=none&insecure=0&host=amzihve0uvgs.l9z3peezungs.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=amzihve0uvgs.l9z3peezungs.workers.dev#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23006
 vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@93.115.24.245:443?security=reality&encryption=none&pbk=jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lt.caminoso.com#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23007
 vless://14b48651-3738-4926-bc09-4c04e87ff80b@soskeynets.lotussec.com:443?mode=stream-one&path=/Join-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&host=static.lotussec.com&fp=chrome&type=xhttp&sni=static.lotussec.com#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23008
-vless://14b48651-3738-4926-bc09-4c04e87ff80b@static.lotussec.com:443?mode=stream-one&path=/Join-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&extra={#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23009
-vless://14b48651-3738-4926-bc09-4c04e87ff80b@static.lotussec.com:443?mode=stream-one&path=/Join-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23010
+vless://14b48651-3738-4926-bc09-4c04e87ff80b@static.lotussec.com:443?mode=stream-one&path=/Join-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23009
+vless://14b48651-3738-4926-bc09-4c04e87ff80b@static.lotussec.com:443?mode=stream-one&path=/Join-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&extra={#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23010
 vless://14b48651-3738-4926-bc09-4c04e87ff80b@static.lotussec.com:443?mode=stream-one&path=/Join-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&insecure=0&host=static.lotussec.com&fp=chrome&type=xhttp&allowInsecure=0&sni=static.lotussec.com#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23011
 vless://14b48651-3738-4926-bc09-4c04e87ff80b@static.lotussec.com:443?mode=stream-one&path=%2FJoin-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&insecure=0&host=static.lotussec.com&fp=firefox&type=xhttp&allowInsecure=0&sni=static.lotussec.com#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%23012
