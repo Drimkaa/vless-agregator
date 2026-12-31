@@ -1,5 +1,5 @@
-#profile-title: VLESS LV 31.12 02:22
-#sub-info-text: Обновлено: 31.12.2026 02:22 МСК | Конфигов: 20 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS LV 31.12 04:03
+#sub-info-text: Обновлено: 31.12.2026 04:03 МСК | Конфигов: 20 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://a7a82991-7a08-483f-9809-bfd0dcca5966@185.252.151.140:24613?security=&encryption=mlkem768x25519plus.native.0rtt.qjtsIAPOG-gNL00WeQyS2m4h0AreG3qjL0rmZXJylHM&headerType=none&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%23001

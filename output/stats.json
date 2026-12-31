@@ -4,31 +4,31 @@
     "AZ": 2,
     "BY": 1,
     "DE": 627,
-    "EE": 24,
-    "FI": 142,
+    "EE": 25,
+    "FI": 138,
     "GE": 1,
     "KZ": 10,
     "LT": 12,
     "LV": 20,
-    "NL": 359,
+    "NL": 357,
     "NO": 8,
-    "PL": 84,
-    "SE": 123,
+    "PL": 85,
+    "SE": 122,
     "TR": 66
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-30T23:22:47+00:00",
-  "geoip_cached_ips": 2292,
-  "geoip_queried_ips": 164,
-  "parsed_nodes": 6452,
-  "resolved_hosts": 2586,
+  "generated_at": "2026-12-31T01:03:17+00:00",
+  "geoip_cached_ips": 2445,
+  "geoip_queried_ips": 23,
+  "parsed_nodes": 6462,
+  "resolved_hosts": 2592,
   "security_filter": "disabled",
-  "selected_nodes": 1479,
+  "selected_nodes": 1474,
   "sources": {
     "alirewa": {
-      "parsed": 932,
+      "parsed": 925,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
@@ -48,11 +48,11 @@
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 129,
+      "parsed": 151,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 61,
+      "parsed": 55,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
@@ -64,7 +64,7 @@
       "url": "https://raw.githubusercontent.com/VovaplusEXP/p-configs/main/Splitted-By-Protocol-Secure/vless.txt"
     },
     "proxycollector": {
-      "parsed": 5,
+      "parsed": 6,
       "url": "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt"
     }
   },
@@ -84,6 +84,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4323,
-  "unresolved_hosts": 237
+  "unique_nodes": 4337,
+  "unresolved_hosts": 235
 }
