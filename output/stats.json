@@ -1,38 +1,38 @@
 {
   "availability_checked": false,
   "country_counts": {
-    "AZ": 1,
+    "AZ": 2,
     "BY": 1,
-    "DE": 611,
-    "EE": 23,
-    "FI": 143,
-    "GE": 2,
+    "DE": 600,
+    "EE": 22,
+    "FI": 136,
+    "GE": 1,
     "KZ": 12,
-    "LT": 12,
+    "LT": 21,
     "LV": 20,
-    "NL": 386,
+    "NL": 398,
     "NO": 8,
-    "PL": 83,
-    "SE": 127,
-    "TR": 71
+    "PL": 81,
+    "SE": 129,
+    "TR": 73
   },
   "country_mode": "server_address_ipinfo",
   "failed_sources": 3,
   "fetched_sources": 7,
-  "generated_at": "2026-12-31T17:54:47+00:00",
-  "geoip_cached_ips": 2433,
-  "geoip_queried_ips": 51,
-  "parsed_nodes": 6319,
-  "resolved_hosts": 2609,
+  "generated_at": "2026-12-31T23:37:37+00:00",
+  "geoip_cached_ips": 2385,
+  "geoip_queried_ips": 134,
+  "parsed_nodes": 6413,
+  "resolved_hosts": 2650,
   "security_filter": "disabled",
-  "selected_nodes": 1500,
+  "selected_nodes": 1504,
   "sources": {
     "alirewa": {
       "parsed": 898,
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt"
     },
     "barry-far": {
-      "parsed": 4669,
+      "parsed": 4597,
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt"
     },
     "captchaq": {
@@ -48,11 +48,11 @@
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt"
     },
     "igareck": {
-      "parsed": 149,
+      "parsed": 250,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"
     },
     "igareck-mobile": {
-      "parsed": 20,
+      "parsed": 91,
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt"
     },
     "nexus-nodes": {
@@ -64,7 +64,7 @@
       "url": "https://raw.githubusercontent.com/VovaplusEXP/p-configs/main/Splitted-By-Protocol-Secure/vless.txt"
     },
     "proxycollector": {
-      "parsed": 6,
+      "parsed": 0,
       "url": "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt"
     }
   },
@@ -84,6 +84,6 @@
     "SE",
     "TR"
   ],
-  "unique_nodes": 4361,
-  "unresolved_hosts": 231
+  "unique_nodes": 4401,
+  "unresolved_hosts": 226
 }

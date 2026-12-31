@@ -1,5 +1,6 @@
-#profile-title: VLESS AZ 31.12 20:54
-#sub-info-text: Обновлено: 31.12.2026 20:54 МСК | Конфигов: 1 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS AZ 01.01 02:37
+#sub-info-text: Обновлено: 01.01.2027 02:37 МСК | Конфигов: 2 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://d0236924-dd68-4c96-8113-cbea03b917a1@188.64.12.3:443?security=none&encryption=none&headerType=none&type=tcp#%F0%9F%87%A6%F0%9F%87%BF%20AZ%20%23001
+vless://358e7bc9-9de1-4906-bdab-396c77e32d0a@gc.honeycdn.org:443?path=/2974715056e0&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=gc-ws.honeybestshop.net&fp=chrome&type=ws&allowInsecure=0&sni=gc-ws.honeybestshop.net#%F0%9F%87%A6%F0%9F%87%BF%20AZ%20%23002
