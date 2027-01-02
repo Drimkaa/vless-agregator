@@ -1,5 +1,5 @@
-#profile-title: VLESS EE 02.01 02:39
-#sub-info-text: Обновлено: 02.01.2027 02:39 МСК | Конфигов: 25 | Страна по IP-адресу; доступность не проверялась
+#profile-title: VLESS EE 02.01 09:19
+#sub-info-text: Обновлено: 02.01.2027 09:19 МСК | Конфигов: 25 | Страна по IP-адресу; доступность не проверялась
 #profile-update-interval: 2
 #subscriptions-sort-type: without
 vless://2edfd299-fd54-4056-9d79-3c99f19bdae1@132.243.223.227:2101?encryption=none&security=tls&sni=132-243-223-227.sslip.io&fp=chrome&insecure=0&allowInsecure=0&type=grpc&authority=&serviceName=fi-grpc-test&mode=gun#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%23001
